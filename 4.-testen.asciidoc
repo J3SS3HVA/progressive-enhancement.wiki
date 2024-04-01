@@ -1,0 +1,64 @@
+# hier vind je alle tests
+
+## faq
+
+simpel weg test ik mijn werk door de link te pasten op verschillende browsers o ze te vergelijken met chrome.
+
+firefox: geen verschil en alles werkt
+
+edge: zelfde resultaat
+
+caniuse.com: alle elementen, style properties werken bijna overal. de enige plekken waar het niet werkt
+is internet explorer en bijna bij alle oudste versies van elke browser
+
+<hr>
+
+Ik zag dat fit content door alle browsers alleen werden ondesteund in hun nieuwste versies
+
+Daarom heb ik voor die browsers een `@supports gegeven` 
+
+Ik geef voor die browsers een max-width 15
+```css
+        @supports(max-width){
+            summary{
+                width: 15em;
+            }
+        }
+
+        summary {
+            width: fit-content;
+            border-radius: 20px 20px 20px 20px;
+	    padding: 2em;
+            background-color: white;
+	    color: black;
+	    border: 1px solid black;
+        }
+```
+
+## carousel
+
+Ook hier geef test ik het op verschillende browsers om te kijken of alles het doet.
+
+edge: ja
+chrome: ja
+firefox: ja
+
+<hr>
+
+Als support heb ik support 40em gegeven aan de article omdat die meer ondersteund word dan vw
+```css
+ @supports (flex: 40em) {
+        article {
+          flex: 40em;
+        }
+      }
+
+      article {
+        flex: 0 0 70vw;
+        height: 30em;
+        margin: auto;
+        padding: 2em;
+        scroll-snap-align: center;
+      }
+
+```
