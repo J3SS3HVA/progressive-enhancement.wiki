@@ -62,3 +62,9 @@ Als support heb ik support 40em gegeven aan de article omdat die meer ondersteun
       }
 
 ```
+
+## menu
+
+Over het algemeen zijn de html properties en css ondersteund door alle browsers die mensen momenteel gebruiken.
+
+Toch heb ik een kleine test gedaan met de browsers die ik heb en zie daar ook geen fouten erin
