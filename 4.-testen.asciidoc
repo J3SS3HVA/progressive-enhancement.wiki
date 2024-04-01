@@ -68,3 +68,13 @@ Als support heb ik support 40em gegeven aan de article omdat die meer ondersteun
 Over het algemeen zijn de html properties en css ondersteund door alle browsers die mensen momenteel gebruiken.
 
 Toch heb ik een kleine test gedaan met de browsers die ik heb en zie daar ook geen fouten erin
+
+## star rating
+
+Ook hier merk ik dat er niet echt elementen of css properties zijn die niet werken voor bepaalde browsers, dus support was hierbij ook niet nodig
+
+Wat ik net als de andere enhancement opdrachten heb gedaan is mijn resultaat testen op andere browsers.
+
+chrome: werkt
+firefox: werkt
+edge: werkt
