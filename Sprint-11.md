@@ -13,6 +13,17 @@ Het word bijvoorbeeld gebruikt om een thema van de website te veranderen.
 
 ## bouwen
 
+**Html code**
+
+Dit is hoe het eruit ziet in de code.
+```html
+<label class="switch">
+	<input type="checkbox">
+	<span class="slider"></span>
+</label>
+```
+[CanIUse type=checkbox](https://caniuse.com/mdn-html_elements_input_type_checkbox)
+Chekbox word goet supported door alle browsers op een paar hele oude versies na.
 
 ## results
 
