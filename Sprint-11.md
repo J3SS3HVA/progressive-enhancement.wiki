@@ -88,7 +88,9 @@ input:checked + .slider:before {
   border-radius: 50%;
 }
 ```
-
+om er zeker van te zijn dat alles werkt heb ik nog een can i use test gepakt voor before en de + selector. Zowel alles word support dus hier is geen alternatief voor om het te fixen. Kortom is basis css en html voor iedereen toegankelijk
+[CanIUse + selector](https://caniuse.com/css-sel2)
+[CainIUse ::before](https://caniuse.com/mdn-css_selectors_before_animation_and_transition_support)
 ## results
 
 **html only results**
