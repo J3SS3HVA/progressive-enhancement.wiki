@@ -27,6 +27,11 @@ Chekbox word goet supported door alle browsers op een paar hele oude versies na.
 
 ## results
 
+**html only results**
+Zonder enkele styling is de switch button een normale checkbox. ook hiermee kunnen users die bepaalde css properties niet supporten nog steeds een standaard checkboxes gebruikt.
+![Schermafbeelding 2024-05-21 115850](https://github.com/J3SS3HVA/progressive-enhancement/assets/144009667/b3afd8a0-7ec7-4f09-9a9f-a461434e00fb)
+![Schermafbeelding 2024-05-21 115905](https://github.com/J3SS3HVA/progressive-enhancement/assets/144009667/5a22c190-59d5-4f6e-8cc9-a67f8275e0bc)
+
 # Switch control
 
 ## analyse
