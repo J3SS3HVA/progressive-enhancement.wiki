@@ -162,7 +162,7 @@ Een picker word gebruikt om iets van een lijstje op een snelle manier iets te ki
         <option value="Cyd Stumpel"></option>
         <option value="Dorien Drees"></option>
         <option value="Joost Faber"></option>
-		<option value="Justus Sturkenboom"></option>
+	<option value="Justus Sturkenboom"></option>
         <option value="Koop Reijnders"></option>
         <option value="Krijn Hoetmer"></option>
         <option value="Sanne 't Hooft"></option>
@@ -172,3 +172,8 @@ Een picker word gebruikt om iets van een lijstje op een snelle manier iets te ki
 
 ```
 ## results
+
+**Html only**
+Met de html layout heb ik hem helemaal werkend gekregen. Of je nou css en javascript gebruikt of niet, je kan altijd erin typen of met de dropdown zelf iets kiezen
+
+![Schermafbeelding 2024-05-22 111832](https://github.com/J3SS3HVA/progressive-enhancement/assets/144009667/60a3a662-83c8-4846-b5e1-0b12ee041838)
