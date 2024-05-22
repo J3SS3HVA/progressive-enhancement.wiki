@@ -94,11 +94,24 @@ om er zeker van te zijn dat alles werkt heb ik nog een can i use test gepakt voo
 ## results
 
 **html only results**
+
 Zonder enkele styling is de switch button een normale checkbox. ook hiermee kunnen users die bepaalde css properties niet supporten nog steeds een standaard checkboxes gebruikt.
 ![Schermafbeelding 2024-05-21 115850](https://github.com/J3SS3HVA/progressive-enhancement/assets/144009667/b3afd8a0-7ec7-4f09-9a9f-a461434e00fb)
 ![Schermafbeelding 2024-05-21 115905](https://github.com/J3SS3HVA/progressive-enhancement/assets/144009667/5a22c190-59d5-4f6e-8cc9-a67f8275e0bc)
 
-# Switch control
+**css results**
+
+Styling toegevoegd die een rainbow background heet + kleine animatie erin
+
+![Schermafbeelding 2024-05-22 103526](https://github.com/J3SS3HVA/progressive-enhancement/assets/144009667/a72c5a25-fa28-4cf1-aaec-16fc49c32ea3)
+
+**javascript results**
+
+Met een script zorg ik ervoor als de switch checked is dat er een animatie uitgevoerd word aan de body en de divs die text weergeven
+
+<img width="500px" src="https://github.com/J3SS3HVA/progressive-enhancement/assets/144009667/da0cde3c-1c81-4d50-95d3-1d85cac436c5">
+
+# Picker
 
 ## analyse
 
