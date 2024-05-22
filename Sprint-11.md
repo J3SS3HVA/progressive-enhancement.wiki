@@ -150,4 +150,25 @@ Een picker word gebruikt om iets van een lijstje op een snelle manier iets te ki
 
 ## bouwen
 
+**HTML**
+
+```html
+<form>
+      <input type="text" list="docenten-lijst"/>
+
+      <datalist id="docenten-lijst">
+        <option value="Berat Zekaj"></option>
+        <option value="Charley Muhren"></option>
+        <option value="Cyd Stumpel"></option>
+        <option value="Dorien Drees"></option>
+        <option value="Joost Faber"></option>
+		<option value="Justus Sturkenboom"></option>
+        <option value="Koop Reijnders"></option>
+        <option value="Krijn Hoetmer"></option>
+        <option value="Sanne 't Hooft"></option>
+        <option value="Suus ten Voorde"></option>
+      </datalist>
+</form
+
+```
 ## results
