@@ -144,6 +144,7 @@ Met een script zorg ik ervoor als de switch checked is dat er een animatie uitge
 # Picker
 
 ## analyse
+Een picker word gebruikt om iets van een lijstje op een snelle manier iets te kiezen. het handige van dit is dat je er voor kan kiezen om een dropdownlijst te zien als je er op klikt of dat je simpel weg de naam scrhijft van de persoon waar je naar opzoek bent.
 
 ## schets
 
