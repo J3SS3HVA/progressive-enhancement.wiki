@@ -93,7 +93,7 @@ om er zeker van te zijn dat alles werkt heb ik nog een can i use test gepakt voo
 [CainIUse ::before](https://caniuse.com/mdn-css_selectors_before_animation_and_transition_support)
 
 **Javascript**
-
+```javascript
 document.addEventListener('DOMContentLoaded', function() {
 const checkbox = document.querySelector('.switch input[type="checkbox"]');
 const divs = document.querySelectorAll('main div');
@@ -119,6 +119,7 @@ checkbox.addEventListener('change', function() {
 	}
 });
 });
+```
 
 ## results
 
