@@ -91,6 +91,35 @@ input:checked + .slider:before {
 om er zeker van te zijn dat alles werkt heb ik nog een can i use test gepakt voor before en de + selector. Zowel alles word support dus hier is geen alternatief voor om het te fixen. Kortom is basis css en html voor iedereen toegankelijk
 [CanIUse + selector](https://caniuse.com/css-sel2)
 [CainIUse ::before](https://caniuse.com/mdn-css_selectors_before_animation_and_transition_support)
+
+**Javascript**
+
+document.addEventListener('DOMContentLoaded', function() {
+const checkbox = document.querySelector('.switch input[type="checkbox"]');
+const divs = document.querySelectorAll('main div');
+const body = document.querySelector('body');
+const htmlElement = document.documentElement;
+
+
+htmlElement.classList.add("js");
+	
+checkbox.addEventListener('change', function() {
+	if (this.checked) {
+		divs.forEach((div, index) => {
+			setTimeout(() => {
+				div.classList.add('animatie');
+			}, index * 200); // 200ms delay between each animation
+		});
+		body.classList.add('bodyanimatie');
+	} else {
+		divs.forEach(div => {
+			div.classList.remove('animatie');
+		});
+		body.classList.remove('bodyanimatie');
+	}
+});
+});
+
 ## results
 
 **html only results**
