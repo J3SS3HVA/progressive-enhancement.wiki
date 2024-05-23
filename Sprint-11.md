@@ -135,7 +135,7 @@ Styling toegevoegd die een rainbow background heet + kleine animatie erin
 
 ![Schermafbeelding 2024-05-22 103526](https://github.com/J3SS3HVA/progressive-enhancement/assets/144009667/a72c5a25-fa28-4cf1-aaec-16fc49c32ea3)
 
-**javascript results**
+**javascript results + pleasurable animation**
 
 Met een script zorg ik ervoor als de switch checked is dat er een animatie uitgevoerd word aan de body en de divs die text weergeven
 
@@ -152,28 +152,164 @@ Een picker word gebruikt om iets van een lijstje op een snelle manier iets te ki
 
 **HTML**
 
+heb hidden gegeven aan de color picker omdat hij zonder css niks kan.
 ```html
 <form>
-      <input type="text" list="docenten-lijst"/>
+      <fieldset class="datalist">
+        <input type="text" list="docenten-lijst" />
 
-      <datalist id="docenten-lijst">
-        <option value="Berat Zekaj"></option>
-        <option value="Charley Muhren"></option>
-        <option value="Cyd Stumpel"></option>
-        <option value="Dorien Drees"></option>
-        <option value="Joost Faber"></option>
-	<option value="Justus Sturkenboom"></option>
-        <option value="Koop Reijnders"></option>
-        <option value="Krijn Hoetmer"></option>
-        <option value="Sanne 't Hooft"></option>
-        <option value="Suus ten Voorde"></option>
-      </datalist>
-</form
+        <datalist id="docenten-lijst">
+          <option value="Berat Zekaj"></option>
+          <option value="Charley Muhren"></option>
+          <option value="Cyd Stumpel"></option>
+          <option value="Dorien Drees"></option>
+          <option value="Joost Faber"></option>
+          <option value="Justus Sturkenboom"></option>
+          <option value="Koop Reijnders"></option>
+          <option value="Krijn Hoetmer"></option>
+          <option value="Sanne 't Hooft"></option>
+          <option value="Suus ten Voorde"></option>
+        </datalist>
+      </fieldset>
+      <fieldset class="colors" hidden>
+        <input type="radio" id="purple" name="color-picker" value="PURPLE" />
+        <label for="purple"></label>
+        <input type="radio" id="blue" name="color-picker" value="BLUE" />
+        <label for="blue"></label>
+        <input type="radio" id="green" name="color-picker" value="GREEN" />
+        <label for="green"></label>
+        <input type="radio" id="yellow" name="color-picker" value="YELLOW" />
+        <label for="yellow"></label>
+      </fieldset>
+
+      <!-- Hint: hoe kun je aan een invoerelement een lijst meegeven? -->
+      <!-- De kleurcodes van FDND:
+			#A675F5
+			#050542
+			#66E5BF
+			#FFFC86
+			-->
+    </form>
+```
+**CSS**
+```css
+  /* Schrijf hier gewoon je CSS voor dit component */
+      .datalist {
+        background-color: var(--green);
+        width: 20em;
+        height: 10em;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        border-radius: 20px;
+      }
+
+      .purple {
+        background-color: var(--purple);
+      }
+
+      .datalist input {
+        border-radius: 5px;
+        border: none;
+        height: 2em;
+        font-size: 16px;
+        text-align: center;
+        font-weight: 900;
+        width: 10em;
+      }
+
+      .colors {
+        display: flex;
+        width: 4em;
+        border: none;
+        /* background-color: transparent; */
+        box-shadow: 0px 0px 49px 15px rgb(0 0 0 / 25%);
+        border-radius: 20px;
+        visibility: visible;
+      }
+
+      .colors label {
+        display: grid;
+        place-items: center;
+        line-height: 1;
+        color: var(--green);
+        width: 1.2em;
+      }
+
+      .colors label:hover:after {
+        border: solid black 2px;
+        width: min-content;
+        height: 1em;
+      }
+
+      .colors label:nth-child(2) {
+        color: var(--purple);
+      }
+
+      .colors label:nth-child(4) {
+        color: var(--blue);
+      }
+
+      .colors label:nth-child(6) {
+        color: var(--green);
+      }
+
+      .colors label:nth-child(8) {
+        color: var(--yellow);
+      }
+
+      .colors label::after {
+        content: "■";
+        font-size: 2em;
+      }
+
+      .colors input {
+        position: absolute;
+        left: -9999em;
+      }
 
 ```
+
+**Javascript**
+
+de script geeft de input voor de namen een nieuwe standaard van 4 em. en word groter als er een naam in komt die niet past
+
+```javascript
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const datalist = document.querySelector(".datalist");
+        const input = document.querySelector("input[type='text']");
+
+        input.addEventListener("input", resizeInput); // bind the "resizeInput" callback on "input" event
+
+        function resizeInput() {
+          // Stel de breedte in op 4em plus de lengte van de ingevoerde tekst
+          this.style.width = this.value.length + 4 + "em"; // Adjust for initial width
+        }
+
+        resizeInput.call(input); // immediately call the function to set initial width
+      });
+    </script>
+```
+
 ## results
 
 **Html only**
 Met de html layout heb ik hem helemaal werkend gekregen. Of je nou css en javascript gebruikt of niet, je kan altijd erin typen of met de dropdown zelf iets kiezen
 
 ![Schermafbeelding 2024-05-22 111832](https://github.com/J3SS3HVA/progressive-enhancement/assets/144009667/60a3a662-83c8-4846-b5e1-0b12ee041838)
+
+
+**CSS**
+Heb nu een basis css styling toegevoegd aan de picker
+
+![csss](https://github.com/J3SS3HVA/progressive-enhancement/assets/144009667/eb217235-daa3-46c3-bc8b-7ff0d42ecaf9)
+
+
+**Javascript**
+hier zie je dat de width anders is als er meer characters in de input zit
+
+
+![cdc](https://github.com/J3SS3HVA/progressive-enhancement/assets/144009667/ce8834f0-e18e-47e9-9c4d-e8e9d46fc809)
+![cdcc](https://github.com/J3SS3HVA/progressive-enhancement/assets/144009667/18b2d932-7a11-4efb-915a-112425f8471d)
