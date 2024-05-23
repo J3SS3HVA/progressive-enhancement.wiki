@@ -313,3 +313,5 @@ hier zie je dat de width anders is als er meer characters in de input zit
 
 ![cdc](https://github.com/J3SS3HVA/progressive-enhancement/assets/144009667/ce8834f0-e18e-47e9-9c4d-e8e9d46fc809)
 ![cdcc](https://github.com/J3SS3HVA/progressive-enhancement/assets/144009667/18b2d932-7a11-4efb-915a-112425f8471d)
+
+### pleasurable
