@@ -322,6 +322,7 @@ hier zie je dat de width anders is als er meer characters in de input zit
 heb in de html en css een kleine animation toegepast die de background van de form animate waarin het input veld zit:
 https://codepen.io/mohaiman/pen/MQqMyo
 **html**
+
 ```html
   <ul class="circles">
           <li></li>
